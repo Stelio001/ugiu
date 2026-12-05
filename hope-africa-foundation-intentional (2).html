@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="Hope Africa Foundation — helping communities build healthier, safer and more hopeful futures.">
+<meta name="theme-color" content="#145c43">
+<title>Hope Africa Foundation | Give Hope</title>
+<style>
+:root{--green:#145c43;--deep:#0d4432;--mint:#eaf4ee;--ink:#202923;--muted:#68756e;--line:#e6ebe7;--cream:#faf9f5;--gold:#f2a541}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;color:var(--ink);font-family:Inter,Arial,sans-serif;line-height:1.6}a{color:inherit;text-decoration:none}button,input,select{font:inherit}.container{width:min(1120px,calc(100% - 40px));margin:auto}
+.top{background:var(--deep);color:#e8f1eb;font-size:12px;padding:7px 0}.top .container{display:flex;justify-content:space-between;gap:12px}
+header{position:sticky;top:0;z-index:20;background:#ffffffed;backdrop-filter:blur(12px);border-bottom:1px solid var(--line)}.nav{height:72px;display:flex;align-items:center;justify-content:space-between}.brand{display:flex;align-items:center;gap:10px;color:var(--green);font-weight:850;letter-spacing:-.04em}.mark{width:36px;height:36px;border-radius:11px;background:var(--green);color:white;display:grid;place-items:center;font-size:18px}.links{display:flex;align-items:center;gap:27px;font-size:14px;font-weight:650;color:#435047}.links a:hover{color:var(--green)}.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;padding:12px 21px;border-radius:999px;border:0;font-weight:750;cursor:pointer;transition:.2s}.primary{background:var(--green);color:white}.primary:hover{background:var(--deep);transform:translateY(-1px)}.outline{background:white;border:1px solid #cbd8cf;color:var(--green)}.menu{display:none;background:white;border:1px solid var(--line);border-radius:9px;padding:8px 12px;color:var(--green);font-size:19px}
+.hero{position:relative;min-height:570px;display:flex;align-items:center;color:white;background:linear-gradient(90deg,rgba(7,42,29,.86),rgba(9,57,40,.45)),url('https://images.unsplash.com/photo-1488521787991-ed7bbaae773c?auto=format&fit=crop&w=2000&q=85') center 43%/cover}.hero-content{max-width:690px;padding:95px 0;animation:rise .8s ease both}.eyebrow{color:#ffd18b;text-transform:uppercase;letter-spacing:.15em;font-size:12px;font-weight:850}.hero h1{font-size:clamp(42px,6vw,70px);line-height:1.02;letter-spacing:-.06em;margin:17px 0}.hero p{font-size:18px;color:#edf3ef;max-width:580px;margin:0 0 28px}.hero-actions{display:flex;gap:12px;flex-wrap:wrap}.hero .outline{background:transparent;color:white;border-color:#ffffffa8}
+.proof{padding:24px 0;border-bottom:1px solid var(--line)}.proof-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}.proof-item{display:flex;align-items:center;gap:12px}.proof-icon{width:38px;height:38px;border-radius:50%;display:grid;place-items:center;background:var(--mint);color:var(--green);font-weight:900}.proof-item strong{display:block;font-size:14px}.proof-item span:last-child{font-size:12px;color:var(--muted)}
+section{padding:78px 0}.intro{max-width:700px;margin-bottom:32px}.kicker{color:var(--green);font-size:12px;text-transform:uppercase;font-weight:850;letter-spacing:.14em}.intro h2,.impact h2,.donate-copy h2,.story h2{font-size:clamp(30px,4vw,46px);line-height:1.1;letter-spacing:-.05em;margin:9px 0 13px}.intro p,.muted{color:var(--muted);margin:0}
+.stories{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}.story-card{border:1px solid var(--line);border-radius:15px;overflow:hidden;background:white}.story-card img{display:block;width:100%;height:205px;object-fit:cover}.story-body{padding:19px}.story-body .number{font-size:11px;font-weight:850;color:var(--green);letter-spacing:.1em}.story-body h3{font-size:19px;line-height:1.25;margin:7px 0}.story-body p{font-size:14px;color:var(--muted);margin:0}
+.impact{background:var(--cream)}.impact-grid{display:grid;grid-template-columns:1fr 1fr;align-items:center;gap:55px}.impact-photo{width:100%;height:430px;object-fit:cover;border-radius:16px}.impact-copy p{color:var(--muted)}.impact-points{display:grid;gap:15px;margin:24px 0}.point{display:flex;gap:12px}.tick{flex:0 0 27px;height:27px;border-radius:50%;background:var(--mint);color:var(--green);display:grid;place-items:center;font-weight:900}.point strong{display:block;font-size:14px}.point span:last-child{font-size:13px;color:var(--muted)}
+.donate{background:var(--deep);color:white}.donate-grid{display:grid;grid-template-columns:.85fr 1.15fr;gap:48px;align-items:start}.donate-copy h2{color:white}.donate-copy p{color:#d4e2da}.donate-copy .eyebrow{color:#ffd18b}.trust{margin-top:24px;padding:15px 17px;border:1px solid #ffffff38;border-radius:12px;color:#d8e6de;font-size:13px}.form{background:white;color:var(--ink);padding:28px;border-radius:17px;box-shadow:0 18px 55px #0002}.form h3{margin:0;font-size:23px}.sub{font-size:13px;color:var(--muted);margin:3px 0 19px}.label{display:block;font-weight:750;font-size:13px;margin:17px 0 8px}.toggle{display:flex;gap:7px}.option{border:1px solid #dce4de;background:white;color:#425047;border-radius:9px;padding:10px 14px;font-size:13px;font-weight:700;cursor:pointer}.option.active{background:var(--mint);border-color:var(--green);color:var(--green);box-shadow:inset 0 0 0 1px var(--green)}.amounts{display:grid;grid-template-columns:repeat(3,1fr);gap:8px}.amounts .option{padding:12px 7px}.amounts small{display:block;font-size:10px;font-weight:500;color:var(--muted);margin-top:2px}.field{width:100%;padding:12px;border:1px solid #dce4de;border-radius:9px;background:white;color:var(--ink);outline:none}.field:focus{border-color:var(--green);box-shadow:0 0 0 3px #145c4318}.form-row{display:grid;grid-template-columns:1fr 1fr;gap:12px}.form .submit{width:100%;margin-top:21px;padding:14px}.fine{font-size:11px;color:var(--muted);text-align:center;margin:10px 0 0}.notice{display:none;background:#fff5e4;color:#765016;border-radius:9px;padding:12px;margin-top:12px;font-size:13px}.notice.show{display:block}
+.about-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:20px;margin-top:28px}.about-card{border-top:2px solid var(--green);padding:18px 0}.about-card h3{margin:0 0 6px;font-size:17px}.about-card p{margin:0;color:var(--muted);font-size:14px}
+.final-cta{background:#f4eee2;border-radius:16px;padding:36px;display:flex;align-items:center;justify-content:space-between;gap:20px}.final-cta h2{font-size:clamp(25px,3vw,36px);line-height:1.1;letter-spacing:-.04em;margin:0 0 6px}.final-cta p{margin:0;color:var(--muted)}
+.disclaimer{text-align:center;padding:10px 15px;background:#fff8e9;color:#71501a;font-size:11px}footer{background:#102e23;color:#d7e2db;padding:40px 0 20px}.footer-grid{display:grid;grid-template-columns:1.6fr 1fr 1fr;gap:30px;padding-bottom:27px}footer .brand{color:white}footer p,footer a{font-size:13px;color:#b8c9bf}footer h4{margin:0 0 10px;color:white}footer .col{display:grid;gap:7px}.copyright{border-top:1px solid #ffffff24;padding-top:15px;display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;font-size:11px;color:#9fb3a7}
+.reveal{opacity:0;transform:translateY(20px);transition:.65s ease}.reveal.visible{opacity:1;transform:none}@keyframes rise{from{opacity:0;transform:translateY(18px)}to{opacity:1;transform:none}}
+@media(max-width:800px){.impact-grid,.donate-grid{grid-template-columns:1fr;gap:30px}.impact-photo{height:330px}.stories{gap:13px}.story-card img{height:155px}.story-body{padding:14px}.story-body h3{font-size:16px}.footer-grid{grid-template-columns:1fr 1fr}.footer-grid>div:first-child{grid-column:1/-1}}
+@media(max-width:620px){.container{width:calc(100% - 30px)}.top .container{justify-content:center}.nav{height:64px}.menu{display:block}.links{display:none;position:absolute;top:64px;left:0;right:0;background:white;padding:18px 20px 22px;border-bottom:1px solid var(--line);flex-direction:column;align-items:stretch;gap:14px}.links.open{display:flex}.links .btn{width:100%}.hero{min-height:520px;background-position:57% center}.hero-content{padding:75px 0}.hero p{font-size:16px}.proof-grid{grid-template-columns:1fr;gap:13px}.proof-item span:last-child{font-size:12px}section{padding:58px 0}.stories{grid-template-columns:1fr}.story-card{display:grid;grid-template-columns:118px 1fr}.story-card img{height:100%;min-height:145px}.story-body{padding:14px}.story-body h3{font-size:16px}.story-body p{font-size:12px}.impact-photo{height:260px}.form{padding:22px 16px}.form-row{grid-template-columns:1fr;gap:0}.final-cta{padding:25px 20px;align-items:flex-start;flex-direction:column}.footer-grid{gap:20px 14px}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{animation-duration:.01ms!important;transition-duration:.01ms!important}.reveal{opacity:1;transform:none}}
+</style>
+</head>
+<body>
+<div class="top"><div class="container"><span>Hope, dignity and opportunity for every community</span><span>South Africa · Africa</span></div></div>
+<header><div class="container nav">
+<a class="brand" href="#home"><span class="mark">♥</span><span>HOPE AFRICA</span></a>
+<button class="menu" id="menu" aria-label="Open menu" aria-expanded="false">☰</button>
+<nav class="links" id="links"><a href="#mission">Our mission</a><a href="#difference">The difference</a><a href="#about">About us</a><a class="btn primary" href="#donate">Donate now</a></nav>
+</div></header>
+<main>
+<section class="hero" id="home"><div class="container"><div class="hero-content">
+<span class="eyebrow">A little help. A lasting difference.</span>
+<h1>Hope grows when we stand together.</h1>
+<p>Every contribution is an opportunity to support people, strengthen communities and create a future with more dignity and possibility.</p>
+<div class="hero-actions"><a class="btn primary" href="#donate">Make a donation ♥</a><a class="btn outline" href="#mission">Discover our mission</a></div>
+</div></div></section>
+<div class="proof"><div class="container proof-grid">
+<div class="proof-item"><span class="proof-icon">♡</span><div><strong>People first</strong><span>Support guided by human needs</span></div></div>
+<div class="proof-item"><span class="proof-icon">✓</span><div><strong>Purposeful giving</strong><span>Every contribution has a purpose</span></div></div>
+<div class="proof-item"><span class="proof-icon">↗</span><div><strong>Lasting progress</strong><span>Building stronger communities</span></div></div>
+</div></div>
+<section id="mission"><div class="container">
+<div class="intro reveal"><span class="kicker">Why we are here</span><h2>Opportunity should reach everyone.</h2><p>Hope Africa Foundation is built around a simple belief: when people come together, meaningful change becomes possible. We focus on practical support that helps individuals and communities move forward.</p></div>
+<div class="stories">
+<article class="story-card reveal"><img src="https://images.unsplash.com/photo-1576091160399-112ba8d25d1d?auto=format&fit=crop&w=900&q=80" alt="Healthcare professional supporting a patient"><div class="story-body"><span class="number">01 / WELLBEING</span><h3>Care and wellbeing</h3><p>Helping people access essential care, support and information.</p></div></article>
+<article class="story-card reveal"><img src="https://images.unsplash.com/photo-1488521787991-ed7bbaae773c?auto=format&fit=crop&w=900&q=80" alt="Children together in their community"><div class="story-body"><span class="number">02 / OPPORTUNITY</span><h3>Children and families</h3><p>Supporting families and creating better opportunities for children.</p></div></article>
+<article class="story-card reveal"><img src="https://images.unsplash.com/photo-1547683905-f686c993aae5?auto=format&fit=crop&w=900&q=80" alt="Community landscape after difficult weather"><div class="story-body"><span class="number">03 / RESILIENCE</span><h3>Community resilience</h3><p>Standing with communities as they respond to challenges and rebuild.</p></div></article>
+</div>
+</div></section>
+<section class="impact" id="difference"><div class="container impact-grid">
+<img class="impact-photo reveal" src="https://images.unsplash.com/photo-1594708767771-a7502209ff51?auto=format&fit=crop&w=1200&q=85" alt="Volunteers supporting people in a community">
+<div class="impact-copy reveal"><span class="kicker">The difference we want to make</span><h2>Your generosity can become someone's turning point.</h2><p>Behind every contribution is a person, a family and a possibility. Our goal is to connect generosity with purposeful support, while treating every community with respect.</p>
+<div class="impact-points"><div class="point"><span class="tick">✓</span><div><strong>Listen to real needs</strong><span>Prioritise the people and communities receiving support.</span></div></div><div class="point"><span class="tick">✓</span><div><strong>Use support with purpose</strong><span>Direct contributions towards clearly communicated priorities.</span></div></div><div class="point"><span class="tick">✓</span><div><strong>Build trust through clarity</strong><span>Share updates and explain how contributions are used.</span></div></div></div>
+<a class="btn primary" href="#donate">Be part of the difference</a>
+</div></div></section>
+<section class="donate" id="donate"><div class="container donate-grid">
+<div class="donate-copy reveal"><span class="eyebrow">Your generosity matters</span><h2>Give today. Keep hope growing.</h2><p>Choose a contribution that feels right for you. A one-time gift can help today, while a monthly contribution can help provide more consistent support over time.</p><div class="trust">We believe giving should be clear and responsible. This demonstration form prepares a donation request only; secure payment processing must be connected before real donations can be accepted.</div></div>
+<form class="form reveal" id="donationForm"><h3>Make your contribution</h3><p class="sub">Choose your preferred way to support. Amounts are in South African Rand (ZAR).</p>
+<label class="label">Donation frequency</label><div class="toggle" id="frequency"><button type="button" class="option active" data-value="One-time">One-time</button><button type="button" class="option" data-value="Monthly">Monthly</button></div>
+<label class="label">Choose an amount</label><div class="amounts" id="amounts">
+<button type="button" class="option" data-amount="100">R100<small>A thoughtful start</small></button>
+<button type="button" class="option active" data-amount="250">R250<small>Make a difference</small></button>
+<button type="button" class="option" data-amount="500">R500<small>Give more support</small></button>
+<button type="button" class="option" data-amount="1000">R1,000<small>Greater impact</small></button>
+<button type="button" class="option" data-amount="2500">R2,500<small>Stand with us</small></button>
+<button type="button" class="option" data-amount="custom">Other<small>Choose your amount</small></button>
+</div><input class="field" id="customAmount" type="number" min="1" step="1" placeholder="Enter amount in ZAR" style="display:none;margin-top:10px">
+<label class="label" for="purpose">Where would you like to direct your support?</label><select class="field" id="purpose" required><option value="">Choose an area</option><option>Where the need is greatest</option><option>Care and wellbeing</option><option>Children and families</option><option>Community resilience</option><option>Education and opportunity</option></select>
+<div class="form-row"><div><label class="label" for="name">Full name</label><input class="field" id="name" autocomplete="name" placeholder="Your name" required></div><div><label class="label" for="email">Email address</label><input class="field" id="email" type="email" autocomplete="email" placeholder="name@email.com" required></div></div>
+<label class="label" for="country">Country</label><select class="field" id="country"><option>South Africa</option><option>Mozambique</option><option>Angola</option><option>Portugal</option><option>Other</option></select>
+<label class="label">Preferred payment method</label><div class="toggle" id="payment"><button type="button" class="option active" data-value="EFT">Bank transfer (EFT)</button><button type="button" class="option" data-value="PayShap">PayShap</button><button type="button" class="option" data-value="Card">Card</button></div>
+<button class="btn primary submit" type="submit">Continue with donation →</button><p class="fine">No payment is taken and your information is not stored by this demonstration.</p><div class="notice" id="notice" role="status" aria-live="polite"></div>
+</form></div></section>
+<section id="about"><div class="container"><div class="intro reveal"><span class="kicker">About Hope Africa</span><h2>Rooted in dignity. Driven by possibility.</h2><p>We want to bring people together around practical support, shared responsibility and a belief in stronger communities.</p></div><div class="about-grid reveal">
+<article class="about-card"><h3>Our mission</h3><p>Connect generosity with initiatives that improve lives and strengthen communities.</p></article>
+<article class="about-card"><h3>Our vision</h3><p>A future where every person has the opportunity to live with dignity and hope.</p></article>
+<article class="about-card"><h3>Our values</h3><p>Compassion, transparency, respect, responsibility and solidarity.</p></article>
+</div></div></section>
+<section style="padding-top:0"><div class="container"><div class="final-cta reveal"><div><h2>Be part of someone's brighter tomorrow.</h2><p>Your support can help turn hope into action.</p></div><a class="btn primary" href="#donate">Donate now ♥</a></div></div></section>
+</main>
+<div class="disclaimer">Demonstration website. Images are illustrative; programme descriptions and donation options do not represent verified activities or financial results.</div>
+<footer><div class="container"><div class="footer-grid">
+<div><a class="brand" href="#home"><span class="mark">♥</span><span>HOPE AFRICA</span></a><p>Working towards stronger communities through compassion, purposeful support and shared hope.</p></div>
+<div><h4>Explore</h4><div class="col"><a href="#mission">Our mission</a><a href="#difference">The difference</a><a href="#about">About us</a></div></div>
+<div><h4>Get involved</h4><div class="col"><a href="#donate">Make a donation</a><a href="mailto:contacto@example.org">Contact us</a></div></div>
+</div><div class="copyright"><span>© <span id="year"></span> Hope Africa Foundation — demonstration concept.</span><span>Give hope. Build possibility.</span></div></div></footer>
+<script>
+const menu=document.getElementById('menu'),links=document.getElementById('links');
+menu.addEventListener('click',()=>{const open=links.classList.toggle('open');menu.setAttribute('aria-expanded',String(open));menu.textContent=open?'✕':'☰'});
+links.querySelectorAll('a').forEach(a=>a.addEventListener('click',()=>{links.classList.remove('open');menu.setAttribute('aria-expanded','false');menu.textContent='☰'}));
+let frequency='One-time',amount=250,payment='EFT';
+function bind(id,attr,fn){const el=document.getElementById(id);el.querySelectorAll('button').forEach(b=>b.addEventListener('click',()=>{el.querySelectorAll('button').forEach(x=>x.classList.remove('active'));b.classList.add('active');fn(b.dataset[attr])}))}
+bind('frequency','value',v=>frequency=v);bind('payment','value',v=>payment=v);
+const custom=document.getElementById('customAmount');
+bind('amounts','amount',v=>{if(v==='custom'){amount=null;custom.style.display='block';custom.focus()}else{amount=Number(v);custom.style.display='none';custom.value=''}});
+custom.addEventListener('input',()=>amount=Number(custom.value));
+document.getElementById('donationForm').addEventListener('submit',e=>{e.preventDefault();const n=document.getElementById('notice'),purpose=document.getElementById('purpose').value,name=document.getElementById('name').value.trim(),email=document.getElementById('email').value.trim();if(!Number.isFinite(amount)||amount<=0)n.textContent='Please enter a valid donation amount.';else if(!purpose||!name||!email)n.textContent='Please complete all required fields.';else n.textContent=`Your donation request is ready: ${new Intl.NumberFormat('en-ZA',{style:'currency',currency:'ZAR',maximumFractionDigits:0}).format(amount)} · ${frequency} · ${purpose} · ${payment}. No payment has been processed.`;n.classList.add('show')});
+document.getElementById('year').textContent=new Date().getFullYear();
+const observer=new IntersectionObserver(entries=>entries.forEach(e=>{if(e.isIntersecting){e.target.classList.add('visible');observer.unobserve(e.target)}}),{threshold:.12});
+document.querySelectorAll('.reveal').forEach(el=>observer.observe(el));
+</script>
+</body>
+</html>
